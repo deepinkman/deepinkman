@@ -5,7 +5,7 @@
 
 <img src="https://file.garden/aiXHFC35GAfAeMwj/updivider.png" title="👁️‍🗨️⠀» 𝐝𝒊𝒗𝒊𝒅𝒆𝒓 𝐜𝒓𝒆𝒅𝒔 𝐭𝒐 @𝐛𝒐𝒖𝒏𝒅𝒃𝒖𝒏𝒏𝒊𝒆 𝐨𝒏 𝐭𝒖𝒎𝒃𝒍𝒓 " width="455" align=left>
 
-<img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+++++++++𝐄𝘆𝗲𝘀+𝗼𝗻+𝗺𝘆+𝗽𝗮𝗴𝗲&abreviated=true">
+<img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+++++++++𝐄𝒚𝒆𝒔+𝐨𝒏+𝐦𝒚+𝐩𝒂𝒈𝒆&abreviated=true">
 
 $\{\text\it\color{#474747}{He⠀will⠀pull⠀the⠀trigger⠀on⠀you⠀and⠀the⠀trigger⠀is⠀of⠀love⠀!}}$
 
