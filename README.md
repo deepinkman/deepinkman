@@ -5,7 +5,7 @@
 
 <img src="https://file.garden/aiXHFC35GAfAeMwj/updivider.png" title="👁️‍🗨️⠀» divider　creds　to　@boundbunnie　on　tumblr " width="455" align=left>
 
-<img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+++++++++Eyes+on+my+page&abreviated=true">
+<img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+Eyes+on+my+page&abreviated=true">
 
 $\{\text\it\color{#474747}{Bend⠀me⠀break⠀me,⠀Anyway⠀you⠀need⠀me.⠀All⠀I⠀want⠀is⠀you.}}$
 
