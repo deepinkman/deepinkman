@@ -7,7 +7,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+++++++++Eyes+on+my+page&abreviated=true">
 
-$\{\text\it\color{#474747}{Bend⠀me⠀break⠀me,⠀Anyway⠀you⠀need⠀me.⠀All⠀I⠀want⠀is⠀you.}}$
+$\{\text\color{#474747}{Bend⠀me⠀break⠀me,⠀Anyway⠀you⠀need⠀me.⠀All⠀I⠀want⠀is⠀you.}}$
 
 ${\textsf{\color{#636363}🌙 - Outsideㅤ⛔ - Onlineㅤ💬 - Chatty}}$
 
