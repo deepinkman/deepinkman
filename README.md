@@ -7,7 +7,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+Eyes+on+my+page&abreviated=true">
 
-$\{\text\it\color{#474747}{He⠀will⠀pull⠀the⠀trigger⠀on⠀you⠀and⠀the⠀trigger⠀is⠀of⠀love⠀!}$
+$\{\text\it\color{#474747}{He⠀will⠀pull⠀the⠀trigger⠀on⠀you⠀and⠀the⠀trigger⠀is⠀of⠀love⠀!}}$
 
 ${\textsf{\color{#636363}🌙 - Outsideㅤ⛔ - Onlineㅤ💬 - Chatty}}$
 
