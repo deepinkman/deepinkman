@@ -3,11 +3,11 @@
 <img src="https://file.garden/aiXHFC35GAfAeMwj/updivider.png" title="👁️‍🗨️⠀» divider　creds　to　@boundbunnie　on　tumblr " width="455">
 
  
-⠀ <img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+Eyes+on+my+page&abreviated=true">
+⠀ <img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+𝐄yes+on+my+page&abreviated=true">
 
 $\{\text\it\color{#474747}{He⠀will⠀pull⠀the⠀trigger⠀on⠀you⠀and⠀the⠀trigger⠀is⠀of⠀love⠀!}}$
 
-${\textsf{\color{#636363}🌙 - Outsideㅤ⛔ - Onlineㅤ💬 - Chatty}}$
+${\textsf{\color{#636363}🌙 - 𝐎utsideㅤ⛔ - 𝐎nlineㅤ💬 - 𝐂hatty}}$
 
 <details align="CENTER">
 <summary>${\textsf{\color{#7f7f7f}ㅤCLICK FOR LINKS}}$</summary>
