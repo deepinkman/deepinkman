@@ -2,9 +2,8 @@
 
 <img src="https://file.garden/aiXHFC35GAfAeMwj/updivider.png" title="👁️‍🗨️⠀» divider　creds　to　@boundbunnie　on　tumblr " width="455">
 
-⠀
-
-<img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+Eyes+on+my+page&abreviated=true">
+ 
+⠀ <img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+Eyes+on+my+page&abreviated=true">
 
 $\{\text\it\color{#474747}{He⠀will⠀pull⠀the⠀trigger⠀on⠀you⠀and⠀the⠀trigger⠀is⠀of⠀love⠀!}}$
 
@@ -17,7 +16,5 @@ ${\textsf{\color{#636363}🌙 - Outsideㅤ⛔ - Onlineㅤ💬 - Chatty}}$
 </details>
 
 [![My scrobbles](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=deepinkman&theme=transparent&text_color=b8b8b8&accent_color=636363&logo_color=9c9c9c&avatar=0&loved_color=474747&count=1)](https://www.last.fm/user/deepinkman)
-
-⠀
 
 <img src="https://file.garden/aiXHFC35GAfAeMwj/downdivider.png" title="👁️‍🗨️⠀» divider　creds　to　@boundbunnie　on　tumblr " width="455">
