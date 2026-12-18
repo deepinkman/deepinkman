@@ -5,9 +5,9 @@
  
 ⠀ <img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+𝐄yes+on+my+page&abreviated=true">
 
-$\{\text\it\color{#474747}{Wanted⠀⠀⠀dead⠀⠀⠀or⠀⠀⠀alive}}$
+${\textsf{\color{#474747}🌙 - 𝐎utsideㅤ⛔ - 𝐎nlineㅤ💬 - 𝐂hatty}}$
 
-${\textsf{\color{#636363}🌙 - 𝐎utsideㅤ⛔ - 𝐎nlineㅤ💬 - 𝐂hatty}}$
+$\{\text\it\color{#636363}{Wanted⠀⠀⠀dead⠀⠀⠀or⠀⠀⠀alive}}$
 
 <details align="CENTER">
 <summary>${\textsf{\color{#7f7f7f}ㅤCLICK FOR LINKS}}$</summary>
