@@ -5,14 +5,14 @@
  
 ⠀ <img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+𝐄yes+on+my+page&abreviated=true">
 
-$\{\text\it\color{#474747}{He⠀will⠀pull⠀the⠀trigger⠀on⠀you⠀and⠀the⠀trigger⠀is⠀of⠀love⠀!}}$
+$\{\text\it\color{#474747}{Wanted⠀⠀⠀dead⠀⠀⠀or⠀⠀⠀alive}}$
 
 ${\textsf{\color{#636363}🌙 - 𝐎utsideㅤ⛔ - 𝐎nlineㅤ💬 - 𝐂hatty}}$
 
 <details align="CENTER">
 <summary>${\textsf{\color{#7f7f7f}ㅤCLICK FOR LINKS}}$</summary>
  
-<sub>[__𝐒𝘁𝗿𝗮𝘄__](https://samcest.straw.page)　⋮　[__𝐀𝘁𝗮𝗯𝗼𝗼𝗸__](https://deepinkman.atabook.org)　⋮　[__𝐏𝗿𝗼𝗻𝗼𝘂𝗻𝘀__](https://pronouns.cc/@deepinkman)</sub>
+<sub>[__𝐒traw__](https://samcest.straw.page)　⋮　[__𝐀tabook__](https://deepinkman.atabook.org)　⋮　[__𝐏ronouns__](https://pronouns.cc/@deepinkman)</sub>
 </details>
 
 [![My scrobbles](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=deepinkman&theme=transparent&text_color=b8b8b8&accent_color=636363&logo_color=9c9c9c&avatar=0&loved_color=474747&count=1)](https://www.last.fm/user/deepinkman)
