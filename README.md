@@ -1,8 +1,5 @@
  <div align="center">
 
-<img src="https://file.garden/aiXHFC35GAfAeMwj/Lucifer2.png" title="👁️‍🗨️⠀» L2　art　from　art　trade　nf2u " width="350" align=left>
-
-
 <img src="https://file.garden/aiXHFC35GAfAeMwj/updivider.png" title="👁️‍🗨️⠀» divider　creds　to　@boundbunnie　on　tumblr " width="455" align=left>
 
 <img src="https://komarev.com/ghpvc/?username=deepinkman-username&color=000000&style=flat-square&label=+Eyes+on+my+page&abreviated=true">
