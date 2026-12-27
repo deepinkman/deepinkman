@@ -1,6 +1,6 @@
 
  <div align="center">
-<img src="https://file.garden/aiXHFC35GAfAeMwj/lokixmobius.gif" title="👁️‍🗨️⠀» gif　made　by　me " width="300" align="left">
+<img src="https://file.garden/aiXHFC35GAfAeMwj/lokixmobius.gif" title="👁️‍🗨️⠀» gif　made　by　me " width="300">
   
 <img src="https://file.garden/aiXHFC35GAfAeMwj/updivider.png" title="👁️‍🗨️⠀» divider　creds　to　@boundbunnie　on　tumblr " width="455">
 
