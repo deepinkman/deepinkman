@@ -1,6 +1,6 @@
 
  <div align="center">
-<img src="https://file.garden/aiXHFC35GAfAeMwj/wipdrawinbg" title="👁️‍🗨️⠀» art　made　by　me WIP" width="300" align="left">
+<img src="https://file.garden/aiXHFC35GAfAeMwj/wipdrawing.png" title="👁️‍🗨️⠀» art　made　by　me WIP" width="300" align="left">
   
 <img src="https://file.garden/aiXHFC35GAfAeMwj/updivider.png" title="👁️‍🗨️⠀» divider　creds　to　@boundbunnie　on　tumblr " width="455">
 
