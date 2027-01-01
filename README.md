@@ -7,7 +7,7 @@
 
 ${\textsf{\color{#474747}🌙 - 𝐎utsideㅤ⛔ - 𝐎nlineㅤ💬 - 𝐂hatty}}$
 
-$\{\text\it\color{#636363}{Hold⠀⠀me⠀⠀just⠀⠀like⠀⠀the⠀⠀morning⠀⠀paper}}$
+$\{\text\it\color{#636363}{Only⠀⠀you⠀⠀know,⠀⠀I've⠀⠀let⠀⠀only⠀⠀you⠀⠀know.}}$
 
 <details align="CENTER">
 <summary>${\textsf{\color{#7f7f7f}ㅤCLICK FOR LINKS}}$</summary>
